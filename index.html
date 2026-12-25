@@ -84,50 +84,8 @@
   </aside>
 </main>
 
-<section class="how" id="how">
-  <h2 data-t="howTitle">Як підключити на сайті кінотеатру</h2>
-  <div class="cols">
-    <div>
-      <h3 data-t="how1">1. Один рядок у коді сторінки</h3>
-      <pre class="scroll"><code>&lt;script src="https://your-host/seatview/seatview.js" async&gt;&lt;/script&gt;</code></pre>
-      <h3 data-t="how2">2. Кнопка біля схеми залу</h3>
-      <pre class="scroll"><code id="snippet">&lt;button data-seatview hidden
-  data-provider="multiplex" data-cinema="0000000017"
-  data-provider-hall="7" data-row="8" data-seat="17"&gt;3D&lt;/button&gt;
+<footer class="fine" data-t="fine">Неофіційне демо, з кінотеатрами не пов'язане. Фільм, сеанси й ціни умовні, розміри екранів і залів орієнтовні.</footer>
 
-&lt;script&gt;
-  // the visitor pressed "Choose this seat"
-  document.addEventListener('seatview:pick', (e) =&gt;
-    cart.select(e.detail.row, e.detail.seat));
-&lt;/script&gt;</code></pre>
-      <p class="after" data-t="how2text">Кнопка сама з'явиться там, де для залу є 3D. Сам віджет завантажиться лише тоді, коли знадобиться.</p>
-      <button class="copy" id="copy" data-t="copy">Скопіювати приклад</button>
-    </div>
-    <div>
-      <h3 data-t="how3">3. Будь-який зал із вашої схеми місць</h3>
-      <pre class="scroll"><code>SeatView.define({
-  provider: 'my-tickets', providerHall: '3', kind: 'std',
-  metres: { screenWidth: 14.2, firstRow: 5.5, rowStep: 1.15 },
-  seats: [{ row: 1, seat: 1, x: 120, y: 40 }, …],
-});</code></pre>
-      <p class="after" data-t="how3text">Координати крісел уже є у квитковій системі, розміри беруться з креслення. Окрему 3D-модель робити не треба.</p>
-      <h3 data-t="how4">4. У мобільному застосунку</h3>
-      <pre class="scroll"><code>webView.load("https://your-host/seatview/embed.html"
-  + "?hall=mx-lavina-7&amp;row=8&amp;seat=17&amp;pick=1")
-
-// { type: "seatview:pick", row: "8", seat: 17 }</code></pre>
-      <p class="after" data-t="how4text">Окрема сторінка на весь екран для WebView в iOS, Android, React Native і Flutter. Обране місце приходить у застосунок повідомленням.</p>
-      <h3 data-t="needTitle">Що потрібно від кінотеатру</h3>
-      <ul>
-        <li data-t="need1">Номер залу в його квитковій системі: за ним віджет знаходить свою 3D-модель.</li>
-        <li data-t="need2">Ряд і місце обраного крісла. Більше нічого: даних глядача й оплати віджет не бачить.</li>
-        <li data-t="need3">Для точної картинки — розміри екрана й залу. Зараз вони оціночні.</li>
-      </ul>
-    </div>
-  </div>
-  <p class="fine" id="fine"></p>
-</section>
-
-<script type="module" src="src/demo-K7N6FSXG.js"></script>
+<script type="module" src="src/demo-IFTKLFON.js"></script>
 </body>
 </html>
